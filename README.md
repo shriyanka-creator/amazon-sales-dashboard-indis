@@ -1,5 +1,3 @@
-# amazon-sales-dashboard-india
-
 # Amazon India Sales Dashboard (Excel)
 
 An Excel business-analytics project that analyses **10,000 Amazon India orders (Jan 2024 – Aug 2026)** to answer three business questions: how the business is performing, which products and categories drive it, and where revenue is being lost.
@@ -62,11 +60,6 @@ An Excel business-analytics project that analyses **10,000 Amazon India orders (
 - **Investigate Electronics returns** (quality, descriptions, packaging) because each return is high-value.
 - **Reduce cancellations in Apparel and Beauty**, for example with clearer sizing and delivery estimates.
 - **Plan inventory and promotions** around the July peak and the February dip.
-
-## How to Use
-1. Download `Amazon Sales Data India.xlsx`.
-2. Open it in Excel and create PivotTables from the data (Insert → PivotTable).
-3. Rebuild the charts and KPI cards using the steps in the analysis above.
 
 ## Author
 **Shriyanka** – Aspiring Business Analyst
